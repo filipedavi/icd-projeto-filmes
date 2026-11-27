@@ -1,0 +1,17 @@
+### JupyterNotebook ###
+
+# Checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+.venv/
+
+# Bases de dados (grandes demais para o repositório)
+databases/*.csv
+databases/*.zip
+databases/*.parquet
+
+# Saídas geradas
+relatorio/*.html
